@@ -40,13 +40,13 @@ role: "Designed and built jointly with one colleague, from data platform to chat
     <li><span class="fv-flow-step">Observe</span><strong>Logs → dashboard</strong><small>Firebase Auth, Firestore history, BigQuery analytics</small></li>
   </ol>
 
-  <h3>Accuracy by design</h3>
-  <p>Each assistant follows the same layered pattern. Prefect flows pull open-source data on a schedule or on demand, land the raw responses, build cleaned production-ready tables in BigQuery, and sync a read-only DuckDB database for fast, predictable tool calls that sits in a VM within the GCP ecosystem. The chat service runs in FastAPI on GCP.</p>
-  <p>A LangGraph ReAct agent combines a small set of SQL and domain tools with a system prompt containing schema, guardrails, and worked examples. The agent validates its own query and answer, discloses filters, and generates deterministic charts or tables from the returned rows instead of asking the model to invent visualizations.</p>
-  <p>Firebase Authentication protects the applications, Firestore stores durable conversation history, and structured request logs plus GCS visualization artifacts feed a BigQuery-backed analytics dashboard. This makes it possible to evaluate not only whether an answer looks plausible, but which prompt, model, query path, latency, and user feedback produced it.</p>
+  <h3>How the answers stay grounded</h3>
+  <p>Prefect flows pull open-source data on a schedule or on demand, land the raw responses, build cleaned tables in BigQuery, and sync a read-only DuckDB database for fast, predictable tool calls that sits in a VM within the GCP ecosystem. The chat service runs in FastAPI on GCP.</p>
+  <p>A LangGraph ReAct agent combines a small set of SQL and domain tools with a system prompt containing schema, guardrails, and worked examples. The agent validates its own query and answer, discloses filters, and generates deterministic charts or tables from the returned rows, so the model never draws a visualization itself.</p>
+  <p>Firebase Authentication protects the applications, Firestore stores durable conversation history, and structured request logs plus GCS visualization artifacts feed a BigQuery-backed analytics dashboard that includes feedback from the user. For any answer, there is full traceability on the prompt, model, query path and latency that produced it.</p>
 
   <h3>Grounding and evaluation</h3>
-  <p>Sports questions often require several operations—filtering a long event history, joining game context, comparing cohorts, or following relationships across tables. I designed the data and retrieval layers around those operations rather than asking the language model to reconstruct facts from prose.</p>
+  <p>Sports questions often require several operations: filtering a long event history, joining game context, comparing cohorts, or following relationships across tables. I designed the data and retrieval layers around those operations, so the language model queries facts instead of reconstructing them from prose.</p>
   <p>Evaluation workflows tested whether responses were supported by the underlying records, whether the requested slice had been applied correctly, and whether the assistant declined questions outside its evidence.</p>
 
   <h2>The assistants</h2>

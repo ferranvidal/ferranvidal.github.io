@@ -23,8 +23,8 @@ latest_posts:
   <div class="fv-hero">
     <div>
       <div class="fv-eyebrow">Senior AI/ML engineer · Data scientist · MIT PhD</div>
-      <h1>I build AI and models that survive contact with real data.</h1>
-      <p class="fv-lede">Nine years across research and engineering, most of it shipping LLM applications, ML models, and the data platforms underneath them. Much of it in sports — FIFA, Google, the English Premier League, the Golden State Warriors — a domain where the data is messy, the latency budget is real, and a wrong answer is visible to millions. I like problems with that shape, whatever the industry.</p>
+      <h1>I turn raw data into models and AI tools people use.</h1>
+      <p class="fv-lede">Nine years across research and engineering, most of it shipping LLM applications, ML models, and the data platforms underneath them. A lot of the work has been in sports (FIFA, Google, the English Premier League, FC Internazionale), where the data is often messy and a wrong answer is visible to millions. I like to solve these types of problems, whatever the industry.</p>
     </div>
     <figure class="fv-portrait">
       <img class="fv-headshot" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Ferran Vidal-Codina">
@@ -45,11 +45,11 @@ latest_posts:
   <section class="fv-section fv-two-column">
     <div>
       <h2>The whole data value chain</h2>
-      <p>I’m happiest when I can follow a problem end to end: get the data from wherever it lives, validate it and make sure it’s consistent, build the model or workflow, and extract insights and value for the stakeholders who need them. I’ve done the work at every layer of the data value chain, so I know exactly where handoffs tend to break down.</p>
+      <p>I’m happiest when I can follow a problem end to end: get the data from wherever it lives, validate it and make sure it’s consistent, build the model or workflow, and extract insights and value for the stakeholders who need them. I’ve done the work at every layer of the data value chain.</p>
     </div>
     <div>
       <h2>How I work</h2>
-      <p>I start with a thorough understanding of the problem and its requirements, then build small and put the work in front of the people who need it early. From there I stay close to the rough edges: the data that exhibits inconsistencies, the cases a model misses, and the general messiness that accompanies real systems. That is where attention to detail matters most, and where I spend real time translating what the data means for stakeholders who may not be technical.</p>
+      <p>I start by pinning down the problem and its requirements, then build small and put the work in front of the people who need it early. I am detail-oriented, because in data work that's usually where things go wrong. I also spend real time explaining what the data means, the choices made and what they represent, as well as the limitations of the solution to stakeholders who may not be technical.</p>
     </div>
   </section>
 

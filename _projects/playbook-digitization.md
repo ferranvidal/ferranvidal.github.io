@@ -19,7 +19,7 @@ role: "Built the synthetic data pipeline, model, and route tracing"
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">This project revolved around training a model that was able to detect routes from NFL playbooks and transforming them into structured objects. The main challenge was that there was no annotated dataset. I designed a computer-vision pipeline that learned to identify and extract routes entirely from synthetic examples.</p>
+  <p class="fv-lede">I trained a model to detect routes in NFL playbooks and convert them into structured objects. The main challenge was that there was no annotated dataset. I designed a computer-vision pipeline that learned to identify and extract routes entirely from synthetic examples.</p>
   <p class="fv-project-period">Project period · {{ page.period }}</p>
   <p class="fv-project-role"><span>Role</span> {{ page.role }}</p>
 
@@ -34,7 +34,7 @@ role: "Built the synthetic data pipeline, model, and route tracing"
 
   <h2>The system</h2>
   <p>I built a synthetic play generator and expanded its variability through adversarial augmentation informed by the real, unlabeled examples. I then trained a U-Net-style semantic-segmentation model in TensorFlow with multiple GPUs. Finally I devised an algorithm to trace the routes from the predicted masks to produce structured play objects.</p>
-  <p>The loss combined focal and Dice terms with topology-aware centerline supervision and hard-example mining. This addressed both the extreme foreground/background imbalance and the operationally important failure mode of broken route segments.</p>
+  <p>The loss combined focal and Dice terms with topology-aware centerline supervision and hard-example mining. This addressed both the extreme foreground/background imbalance and broken route segments, which make a traced play unusable.</p>
 
   <h2>Evaluation</h2>
   <p>Synthetic validation data supported repeatable model selection, but the real objective was performance on scanned client cards. Subject-matter experts annotated a small real-world evaluation set, on which the system achieved greater than 80% intersection over union despite using no real images for training.</p>

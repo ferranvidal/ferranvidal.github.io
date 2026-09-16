@@ -40,7 +40,7 @@ role: "Research scientist at the MIT Sports Lab"
   </div>
 
   <h2>Impact</h2>
-  <p>The work helped FIFA evaluate the technology pipeline, as well as the data providers to improve their systems. The insights that we generated were a key factor for deciding that SAOT was ready to be used at the 2022 FIFA World Cup. I applied the following mindset throughout the project: test the data path under realistic operating conditions, examine the data quality and consistency with a critical eye, and make failure modes visible. This methodology continues to be how I build production systems.</p>
+  <p>The work helped FIFA evaluate the technology pipeline, as well as the data providers to improve their systems. Our findings supported FIFA's decision that SAOT was ready for the 2022 FIFA World Cup.</p>
   <p>Read the <a href="https://www.fifa.com/technical/media-releases/semi-automated-offside-technology-to-be-used-at-fifa-world-cup-2022-tm">FIFA announcement</a> and the <a href="https://www.technologyreview.com/2026/06/23/1138214/heads-in-the-game/">MIT Technology Review interview</a> covering the Sports Lab's work with FIFA.</p>
 
 {% include project_navigation.liquid %}
