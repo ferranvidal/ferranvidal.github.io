@@ -10,7 +10,7 @@ nav_order: 2
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">I am a hands-on data scientist, AI and machine-learning engineer with nine years of research and engineering experience, including seven years delivering production data platforms, ML systems, and AI applications.</p>
+  <p class="fv-lede">Seven years delivering production data platforms, ML systems, and AI applications, on top of nine years of research and engineering. I work hands-on across the whole stack, and I have led the technical work on every engagement listed below.</p>
 
   <h2>Professional experience</h2>
 

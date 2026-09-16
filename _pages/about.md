@@ -22,9 +22,9 @@ latest_posts:
 <div class="fv-home">
   <div class="fv-hero">
     <div>
-      <div class="fv-eyebrow">Data scientist · AI/ML engineer · MIT PhD</div>
-      <h1>I build production AI, data systems and models for complex, high-stakes domains.</h1>
-      <p class="fv-lede">My career spans nine years across research and engineering, including production work for FIFA, Google, the English Premier League, the Golden State Warriors, FC Internazionale, and US Soccer. I turn difficult data and modeling problems into systems people can trust and use.</p>
+      <div class="fv-eyebrow">Senior AI/ML engineer · Data scientist · MIT PhD</div>
+      <h1>I build AI and data systems that survive contact with real data.</h1>
+      <p class="fv-lede">Nine years across research and engineering, most of it shipping LLM applications, ML models, and the data platforms underneath them. Much of it in sports — FIFA, the English Premier League, the Golden State Warriors — a domain where the data is messy, the latency budget is real, and a wrong answer is visible to millions. I like problems with that shape, whatever the industry.</p>
     </div>
     <figure class="fv-portrait">
       <img class="fv-headshot" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Ferran Vidal-Codina">
@@ -44,7 +44,7 @@ latest_posts:
 
   <section class="fv-section fv-two-column">
     <div>
-      <h2>Across the stack</h2>
+      <h2>The whole data value chain</h2>
       <p>I’m happiest when I can follow a problem end to end: get the data from wherever it lives, validate it and make sure it’s consistent, build the model or workflow, and extract insights and value for the stakeholders who need them. I’ve done the work at every layer of the data value chain, so I know exactly where handoffs tend to break down.</p>
     </div>
     <div>

@@ -12,7 +12,7 @@ results:
   - "450+ matches"
   - "90%+ detection rate"
   - "Deployed at the 2022 World Cup"
-capability: "Applied ML"
+capability: "Data science & modeling"
 role: "Led the algorithm work from applied research through production deployment"
 ---
 

@@ -12,7 +12,7 @@ results:
   - "80+ matches"
   - "GCP · RabbitMQ"
   - "FIFA World Cup 2022"
-capability: "Real-time data"
+capability: "Data validation"
 role: "Research scientist at the MIT Sports Lab, working alongside two technology vendors"
 ---
 

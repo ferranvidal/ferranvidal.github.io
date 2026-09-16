@@ -12,7 +12,7 @@ results:
   - "3 production assistants"
   - "100M+ records"
   - "LangGraph · BigQuery · DuckDB"
-capability: "LLM systems"
+capability: "AI systems"
 role: "Designed and built jointly with one colleague, from data platform to chat interface"
 ---
 
