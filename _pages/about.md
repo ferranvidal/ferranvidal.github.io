@@ -23,8 +23,8 @@ latest_posts:
   <div class="fv-hero">
     <div>
       <div class="fv-eyebrow">Senior AI/ML engineer · Data scientist · MIT PhD</div>
-      <h1>I build AI and data systems that survive contact with real data.</h1>
-      <p class="fv-lede">Nine years across research and engineering, most of it shipping LLM applications, ML models, and the data platforms underneath them. Much of it in sports — FIFA, the English Premier League, the Golden State Warriors — a domain where the data is messy, the latency budget is real, and a wrong answer is visible to millions. I like problems with that shape, whatever the industry.</p>
+      <h1>I build AI and models that survive contact with real data.</h1>
+      <p class="fv-lede">Nine years across research and engineering, most of it shipping LLM applications, ML models, and the data platforms underneath them. Much of it in sports — FIFA, Google, the English Premier League, the Golden State Warriors — a domain where the data is messy, the latency budget is real, and a wrong answer is visible to millions. I like problems with that shape, whatever the industry.</p>
     </div>
     <figure class="fv-portrait">
       <img class="fv-headshot" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Ferran Vidal-Codina">
