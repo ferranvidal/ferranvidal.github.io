@@ -13,7 +13,7 @@ results:
   - "~50 ms p99 latency"
   - "RabbitMQ → gRPC on GCP"
 capability: "Data engineering"
-role: "Two-person engagement; I designed and ran both generations of the service"
+role: "Built both platforms with a colleague; I ran both generations of the service"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">

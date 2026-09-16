@@ -13,7 +13,7 @@ results:
   - "Multi-GPU TensorFlow"
   - "&gt;80% real-world IoU"
 capability: "Computer vision"
-role: "Two-person engagement; I built the synthetic data pipeline, model, and route tracing"
+role: "Built the synthetic data pipeline, model, and route tracing"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">

@@ -13,7 +13,7 @@ results:
   - "GCP · RabbitMQ"
   - "FIFA World Cup 2022"
 capability: "Data validation"
-role: "Research scientist at the MIT Sports Lab, working alongside two technology vendors"
+role: "Research scientist at the MIT Sports Lab"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">

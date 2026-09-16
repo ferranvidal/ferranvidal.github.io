@@ -13,7 +13,7 @@ results:
   - "90%+ detection rate"
   - "Deployed at the 2022 World Cup"
 capability: "Data science & modeling"
-role: "Led the algorithm work from applied research through production deployment"
+role: "Developed the algorithm work by myself, deployed in production with one colleague"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
