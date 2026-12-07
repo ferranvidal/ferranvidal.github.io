@@ -1,39 +1,40 @@
 ---
 layout: page
-title: Streaming Live Skeletal & Tracking Data
-description: Cloud infrastructure for live sports data collection.
+title: Collecting live skeletal tracking data for FIFA
+description: Collecting live skeletal tracking data to assess latency.
 period: 2021 – present
+board_order: 40
 img:
 permalink: /projects/data-platforms/
 importance: 5
 featured: true
-summary: "Two generations of cloud services streaming live skeletal and tracking data during FIFA technology-certification events."
+board: "Live data collection at FIFA events"
+summary: "I built and still run the services that collect live skeletal tracking data used during FIFA technology certification events."
 results:
   - "~10 MB/s peak load"
-  - "~50 ms p99 latency"
-  - "RabbitMQ → gRPC on GCP"
+  - "99% of messages in <50 ms"
 capability: "Data engineering"
-role: "Built both platforms with a colleague; I ran both generations of the service"
+role: "Built both services within TTY Analytics and run them during events"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">Two generations of the same live-ingestion system, both on GCP: a RabbitMQ pipeline that carried FIFA certification events from 2021 to 2023, and the gRPC service that replaced it from 2024 onward.</p>
-  <p class="fv-project-period">Project period · {{ page.period }}</p>
+  <p class="fv-lede">I built and still run the services that collect live skeletal tracking data used during FIFA technology certification events.</p>
+  <p class="fv-project-period">{{ page.period }}</p>
   <p class="fv-project-role"><span>Role</span> {{ page.role }}</p>
 
   <div class="fv-metric-row">
-    <div><strong>10 MB/s</strong><span>live tracking throughput</span></div>
-    <div><strong>50 ms</strong><span>p99 end-to-end latency</span></div>
-    <div><strong>10+ data providers</strong><span>over 8 FIFA certification events</span></div>
+    <div><strong>~100 MB/s</strong><span>peak data rate</span></div>
+    <div><strong>~50 ms</strong><span>or less for 99% of messages</span></div>
+    <div><strong>10+ providers</strong><span>across 8 FIFA events and 6 years</span></div>
   </div>
 
-  <h2>RabbitMQ live ingestion (2021 – 2023)</h2>
-  <p>I built a live data-collection service on GCP using RabbitMQ to collect center-of-mass, skeletal-tracking, and connected-ball data during FIFA technology-certification events and testing sessions, including the validation work behind Semi-Automated Offside Technology (SAOT). It carried certification-event traffic through 2023, when I replaced it with a gRPC-based system built for the scale the next generation of events demanded.</p>
+  <h2>First service (2021–2023)</h2>
+  <p>We used RabbitMQ on Google Cloud to collect feeds from various player tracking technologies and ball sensors and assess their latency. It was instrumental during <a href="{{ '/projects/saot-technology-validation/' | relative_url }}">FIFA's offside tests</a> to ensure the data providers were able to deliver high-quality data within a few seconds.</p>
 
-  <h2>gRPC live ingestion (2024 – present)</h2>
-  <p>I built a gRPC service on GCP to replace the RabbitMQ pipeline. It ingests live soccer tracking and skeletal data and stores it automatically. It has run at FIFA technology-certification events since 2024, sustaining peak loads of ~10 MB/s over event sessions with ~50 ms p99 end-to-end latency.</p>
+  <h2>Current service (2024–present)</h2>
+  <p>We switched to gRPC to future-proof the infrastructure. The service collects data and evaluates the end-to-end latency during FIFA certification events.</p>
 
 {% include project_navigation.liquid %}
 

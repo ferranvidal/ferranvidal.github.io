@@ -1,0 +1,24 @@
+{% comment %}
+  Homepage board: a tangle goes into me, then one line through the featured projects to email.
+  Set `board_order` to position each project and `board` to label it.
+  Positions and the line come from bin/draw_board.py.
+{% endcomment %}
+{% assign projects = site.projects | where: 'featured', true | sort: 'board_order' %}
+<div class="fv-board">
+  {% include board_lines.liquid %}
+  <ul>
+    <li class="fv-spot-0">
+      <a href="{{ '/experience/' | relative_url }}"
+        ><span class="fv-mark fv-mark--me" style="background-image: url('{{ '/assets/img/headshot.jpg' | relative_url }}')"></span>My experience</a
+      >
+    </li>
+    {% for project in projects %}
+      <li class="fv-spot-{{ forloop.index }}">
+        <a href="{{ project.url | relative_url }}"><span class="fv-mark"></span>{{ project.board }}</a>
+      </li>
+    {% endfor %}
+    <li class="fv-spot-{{ projects.size | plus: 1 }} fv-goal">
+      <a href="mailto:vc.ferran@gmail.com">Email me</a>
+    </li>
+  </ul>
+</div>

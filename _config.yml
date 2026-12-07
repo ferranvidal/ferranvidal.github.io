@@ -9,9 +9,9 @@ last_name: Vidal-Codina
 contact_note: >
   The best way to reach me is by email or LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ferran Vidal-Codina is an MIT-trained data scientist and machine learning engineer who builds production AI, analytics, and data systems.
+  Ferran Vidal-Codina is a data scientist and machine learning engineer with an MIT PhD. His projects include motion capture from phone video at EyeCues, sports chatbots, and tests of FIFA’s offside technology.
 footer_text: >
-  <span class="fv-footer-contact"><a href="mailto:vc.ferran@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ferranvc">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=GsF2GmAAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a> · <a href="/assets/pdf/Ferran_Vidal_Codina_Resume.pdf">Résumé (PDF)</a></span>
+  <span class="fv-footer-contact"><a href="mailto:vc.ferran@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ferranvc">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=GsF2GmAAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a> · <a href="/assets/pdf/Ferran_Vidal_Codina_Resume.pdf">Résumé (PDF)</a> · <a href="https://huggingface.co/spaces/ferranvidal/career_conversation">Chat with my CV (AI)</a></span>
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> and hosted on GitHub Pages.
 keywords: data science, machine learning, artificial intelligence, sports analytics, data engineering, MIT # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
@@ -547,7 +547,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400..700;1,400..700&family=Shantell+Sans:wght@400..700&display=swap"
   highlightjs:
     integrity:
       css:

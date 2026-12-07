@@ -1,21 +1,31 @@
 # Ferran Vidal-Codina
 
-Source for my personal portfolio and professional website.
+My portfolio is at [ferranvidal.github.io](https://ferranvidal.github.io). It runs on Jekyll with the [al-folio](https://github.com/alshedivat/al-folio) theme.
 
-Published at [ferranvidal.github.io](https://ferranvidal.github.io).
+## Local preview
 
-The site presents selected production AI, machine learning, sports analytics, and data-platform work. It is built with [al-folio](https://github.com/alshedivat/al-folio), Jekyll, and GitHub Pages.
-
-## Local development
+Use Ruby 3.3 with Bundler and Node.js 20. Run these commands from the repository root. If this checkout has a `.ruby-env` directory, run `export PATH="$PWD/.ruby-env/bin:$PATH"` first.
 
 ```bash
 bundle install
 npm ci
-bundle exec jekyll serve
+bundle exec jekyll serve --host 127.0.0.1 --port 4001 --livereload
 ```
 
-The local site is available at `http://localhost:4000`.
+Open [http://127.0.0.1:4001/](http://127.0.0.1:4001/). Keep the terminal running. Jekyll rebuilds the site and refreshes your browser as you save changes.
 
 ## Deployment
 
-Pushing to `main` triggers the deployment workflow. The generated site is published from the `gh-pages` branch.
+Commit your changes on `main`, then push. GitHub Actions builds the site and publishes it from `gh-pages`.
+
+```bash
+git push origin main
+```
+
+To deploy the current `main` again, run the workflow manually with the GitHub CLI.
+
+```bash
+gh workflow run deploy.yml --ref main
+```
+
+Check the result in [GitHub Actions](https://github.com/ferranvidal/ferranvidal.github.io/actions/workflows/deploy.yml).

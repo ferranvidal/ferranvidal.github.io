@@ -10,34 +10,24 @@ nav_order: 2
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">Seven years delivering production data platforms, ML systems, and AI applications, on top of nine years of research and engineering. I work hands-on across the whole stack, and I have led the technical work on every engagement listed below.</p>
-
   <h2>Professional experience</h2>
 
   <div class="fv-timeline-item">
     <div class="fv-timeline-date">2022 – present</div>
     <div>
       <h3>Lead AI and Data Scientist · TTY Analytics and Consulting</h3>
-      <p>Lead data engineering, data science, machine learning, and AI delivery across a two-person consultancy. I have supported sports and technology organizations including the Golden State Warriors, Google, MIT Sports Lab, FIFA, FC Internazionale, the English Premier League, US Soccer and a few sports tech startups.</p>
-      <p class="fv-meta">LLM applications · data engineering · computer vision · data platforms · cloud architecture · technical evaluation · real-time data collection</p>
+      <p>I build data pipelines, train models, conduct and present analsyes to stakeholders and develop AI products in a two-person consultancy. Clients include Google, FIFA, the Golden State Warriors, FC Internazionale and the English Premier League.</p>
+      <h4>EyeCues</h4>
+      <p class="fv-meta">August 2026 – present</p>
+      <p>I am building motion capture systems from phone, video generation pipelines from synthetic coordinates and Gemini harnesses to assess its usability in detecting faults during fitness exercises. <a href="{{ '/projects/eyecues/' | relative_url }}">EyeCues project</a></p>
     </div>
   </div>
-
-  <!-- <div class="fv-timeline-item">
-    <div class="fv-timeline-date">2025 – present</div>
-    <div>
-      <h3>Independent product builder</h3>
-      <p>Designed and built an AI-assisted meal-planning application for toddlers, from the product experience through authentication, subscriptions, payments, email, and deployment.</p>
-      <p class="fv-meta">Next.js · React · MongoDB · Auth.js · Stripe · OpenAI · DeepSeek</p>
-    </div>
-  </div> -->
 
   <div class="fv-timeline-item">
     <div class="fv-timeline-date">2019 – 2023</div>
     <div>
       <h3>Research Scientist · MIT Sports Lab</h3>
-      <p>Led applied data science and machine learning research for FIFA. Developed production analytics for elite football competitions, created the auto-eventing algorithm deployed after matches at the 2022 FIFA World Cup, and validated sensing systems behind Semi-Automated Offside Technology.</p>
-      <p class="fv-meta">FIFA-sponsored · tracking data · skeletal data · event detection · technology validation</p>
+      <p>I developed an algorithm to find passes and shots after matches using player and ball tracking data, sponsored by FIFA. The algorithm was used at the 2022 World Cup. I also validated the conntected ball and skelton data tracking systems behind FIFA's Semi-Automated Offside Technology offside technology.</p>
     </div>
   </div>
 
@@ -45,8 +35,7 @@ nav_order: 2
     <div class="fv-timeline-date">2017 – 2019</div>
     <div>
       <h3>Postdoctoral Associate · MIT</h3>
-      <p>Continued computational-electromagnetics research stemming from my PhD while transitioning into sports data science. Led a San Antonio Spurs-sponsored project connecting video tracking with athlete load and mentored six teams of students undertaking sports-related data projects.</p>
-      <p class="fv-meta">Aerospace Computational Design Lab · Sports Lab · numerical methods</p>
+      <p>I studied how light interacts with metals at the nanoscale. I also led a project sponsored by the San Antonio Spurs to estimate player external load from video.</p>
     </div>
   </div>
 
@@ -88,9 +77,9 @@ nav_order: 2
     <div><h3>CFIS Honorary Degree in Interdisciplinary Education</h3><p>Awarded for successful completion of the CFIS dual-degree program at UPC-BarcelonaTech.</p></div>
   </div>
 
-  <h2>Technical focus</h2>
+  <h2>Technical skills</h2>
   <p><strong>Languages:</strong> Python, SQL, JavaScript</p>
-  <p><strong>AI and ML:</strong> retrieval-augmented generation, agentic workflows, LangChain, TensorFlow, PyTorch, computer vision, deep learning</p>
+  <p><strong>AI and ML:</strong> Claude code, Codex, retrieval-augmented generation, agentic workflows, LangChain, TensorFlow, PyTorch, computer vision, deep learning</p>
   <p><strong>Cloud and data:</strong> GCP, AWS, BigQuery, Redshift, Spark, DuckDB, Neo4j, MongoDB, Prefect, Airflow, RabbitMQ, gRPC</p>
   <p><strong>Engineering:</strong> Docker, Git, FastAPI, Next.js, React, Tailwind CSS</p>
 

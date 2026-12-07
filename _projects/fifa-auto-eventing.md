@@ -1,46 +1,43 @@
 ---
 layout: page
-title: Extracting Match Events from Tracking Data
-description: Turning player and ball tracking data into structured football events.
+title: Detecting passes and shots
+description: An algorithm FIFA used to find detect events from player and ball positions.
 period: July 2019 – June 2023
+board_order: 60
 img:
 permalink: /projects/fifa-auto-eventing/
 importance: 3
 featured: true
-summary: "A provider-agnostic system that automatically detected and extracted structured events from player and ball tracking data."
+board: "Detecting passes and shots"
+summary: "I wrote a decision-tree algorithm to find passes, shots, and set pieces from player and ball positions."
 results:
-  - "450+ matches"
-  - "90%+ detection rate"
-  - "Deployed at the 2022 World Cup"
+  - ">90% detection for basic events"
+  - "Used at 2022 World Cup"
 capability: "Data science & modeling"
-role: "Developed the algorithm work by myself, deployed in production with one colleague"
+role: "Designed the algorithm solo and deployed it with one colleague"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">I developed a provider-agnostic system that automatically detects football events from player and ball tracking data. The work moved from applied research to post-match deployment at the 2022 FIFA World Cup.</p>
-  <p class="fv-project-period">Project period · {{ page.period }}</p>
+  <p class="fv-lede">I wrote a decision-tree algorithm to find passes, shots, and set pieces from player and ball positions. </p>
+  <p class="fv-project-period">{{ page.period }}</p>
   <p class="fv-project-role"><span>Role</span> {{ page.role }}</p>
 
   <div class="fv-metric-row">
     <div><strong>450+</strong><span>professional matches</span></div>
-    <div><strong>&gt;90%</strong><span>event detection</span></div>
+    <div><strong>&gt;90%</strong><span>detection for most event types</span></div>
     <div><strong>&gt;95%</strong><span>set-piece detection</span></div>
   </div>
 
-  <h2>The problem</h2>
-  <p>Traditional football event data is manually collected, and is thus expensive, unreliable and often inconsistent across competitions and providers. Tracking feeds record the position of every player and the ball many times per second, so they carry context that event data lacks. When we started in 2019, no one in academia or industry had found a way to derive event data from tracking data.</p>
+  <h2>How it works</h2>
+  <p>The algorithm uses player and ball positions to estimate who has the ball. It combines changes in possession with football rules to identify events.</p>
 
-  <h2>The approach</h2>
-  <p>I designed a decision-tree algorithm that extracts events from any provider’s tracking data, by exploiting changes in ball possession: first determine when a player is in possession and how it changes, then combine those signals with football rules and spatial configurations to identify in-play events and set pieces.</p>
-  <p>The model included tunable tolerances for player proximity, ball displacement, speed, and direction. I used held-out matches and Bayesian optimization to calibrate those parameters, while keeping evaluation separated by provider, event type, and match phase to ensure the shortcomings of the model were visible.</p>
-    <p>Throughout this project, we partnered with data companies, football clubs (FC Barcelona) and competition organizers (Bundesliga, English Premier League) to source data from multiple leagues, formats and providers to further validate the approach.</p>
+  <h2>How I tested it</h2>
+  <p>I tuned thresholds for distance, speed, and direction. I checked detection rates separately by data provider, event type, and phase of play. I tested the algorithm on over 450 professional matches across different leagues and seasons. We deployed the algorithm for after-match auto-eventing at the 2022 World Cup, running inside FIFA's Data Hub.</p>
 
-  <h2>Production and impact</h2>
-  <p>The pipeline ran on GCP, wrote generated events to a data warehouse and data lake, and produced automated match reports. It was used for post-match auto-eventing at the 2022 FIFA World Cup, inside FIFA's data pipeline.</p>
-  <p>The research received the International Sports Engineering Association and Springer Sports Engineering Paper of the Year award in 2022.</p>
-  <p>We were the first to publish this approach. Today, every major football tracking-data company offers a similar automated event product.</p>
+  <h2>What was the impact</h2>
+  <p>This work sparked collaborations with data providers, league organizers and particular clubs. The ultimate consequence was that the top three tracking data providers launched their own internal auto-eventing verticals after we showed them it was not only feasible but preferrable. The published article earned the 2022 Paper of the Year award by ISEA.</p>
 
   <figure class="fv-figure">
     <img src="{{ '/assets/img/isea_infographic.jpg' | relative_url }}" alt="ISEA infographic summarizing the automatic event detection research">

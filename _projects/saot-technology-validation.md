@@ -1,46 +1,41 @@
 ---
 layout: page
-title: Technical Validation of FIFA's SAOT
-description: Live data collection, quality assessment, and synchronization protocols for FIFA's semi-automated offside technology.
+title: Validating FIFA’s offside technology
+description: I diagnosed systematic issues in the skeletal tracking data and the sensor data from the connected ball, and validated how the technology held up during matches.
 period: January 2021 – June 2022
+board_order: 50
 img:
 permalink: /projects/saot-technology-validation/
 importance: 2
 featured: true
-summary: "Live data collection, latency assessment, and quality validation for the sensing systems behind FIFA’s novel offside technology."
+board: "FIFA offside tests"
+summary: "I diagnosed fundamental issues in the skeletal tracking data and the sensor data from the connected ball, and validated how the technology held up during matches."
 results:
-  - "80+ matches"
-  - "GCP · RabbitMQ"
-  - "FIFA World Cup 2022"
+  - "80+ matches and test sessions"
+  - "Unveiled at the 2022 World Cup"
 capability: "Data validation"
-role: "Research scientist at the MIT Sports Lab"
+role: "External data validator as a research scientist at the MIT Sports Lab"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">At the MIT Sports Lab, I worked with FIFA alongside Hawkeye Innovations and Kinexon to validate the optical skeletal-tracking and connected-ball systems that underpin Semi-Automated Offside Technology (SAOT).</p>
-  <p class="fv-project-period">Project period · {{ page.period }}</p>
+  <p class="fv-lede">I diagnosed systematic issues in the skeletal tracking data and the sensor data from the connected ball. I validated that both technologies were properly synced and that the instant where the ball was kicked was identified as such during matches.</p>
+  <p class="fv-project-period">{{ page.period }}</p>
   <p class="fv-project-role"><span>Role</span> {{ page.role }}</p>
 
   <div class="fv-metric-row">
-    <div><strong>80+</strong><span>matches and test sessions</span></div>
-    <div><strong>Live</strong><span>collection and latency assessment</span></div>
-    <div><strong>FIFA 2022</strong><span>World Cup deployment context</span></div>
+    <div><strong>80+</strong><span>matches and test sessions over 18 months.</span></div>
+    <div><strong>2022</strong><span>unveiled at the FIFA World Cup</span></div>
   </div>
 
-  <h2>The problem</h2>
-  <p>This new offside technology only works when the two sensing systems are accurate, timely, and synchronized. The challenge was to assess skeletal tracking and connected ball feeds under live-event conditions and identify the failure modes that could compromise a decision at the exact moment the offside is officiated.</p>
-
-  <h2>The system</h2>
-  <p>I developed a live data-collection platform using <a href="{{ '/projects/data-platforms/' | relative_url }}">RabbitMQ and Google Cloud Platform</a>, measured latency from collection to reception, and performed statistical analyses of data quality and consistency across providers. I also analyzed the synchronization between connected-ball and skeletal-tracking data so the two sources could support a reliable officiating workflow.</p>
+  <h2>What I checked</h2>
+  <p>I used our <a href="{{ '/projects/data-platforms/' | relative_url }}">live tracking service</a> to collect both feeds. I identified the systematic issues present on both feeds for different latencies, and communicated the findings back to the technology providers to assist their internal development. The results helped FIFA decide that the technology was ready to be introduced to the footballing world at the 2022 World Cup in Qatar.</p>
 
   <div class="fv-video-embed">
     <iframe src="https://www.youtube.com/embed/rPCovGdxsVM" title="Semi-Automated Offside Technology" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 
-  <h2>Impact</h2>
-  <p>The work helped FIFA evaluate the technology pipeline, as well as the data providers to improve their systems. Our findings supported FIFA's decision that SAOT was ready for the 2022 FIFA World Cup.</p>
   <p>Read the <a href="https://www.fifa.com/technical/media-releases/semi-automated-offside-technology-to-be-used-at-fifa-world-cup-2022-tm">FIFA announcement</a> and the <a href="https://www.technologyreview.com/2026/06/23/1138214/heads-in-the-game/">MIT Technology Review interview</a> covering the Sports Lab's work with FIFA.</p>
 
 {% include project_navigation.liquid %}

@@ -1,43 +1,43 @@
 ---
 layout: page
-title: Digitizing NFL Playbooks
-description: Synthetic data and semantic segmentation for converting play diagrams into structured objects.
+title: Digitizing NFL playbooks
+description: Training a computer vision model to extract routes from scanned NFL playbooks.
 period: 2025 – 2026
+board_order: 30
 img:
 permalink: /projects/playbook-digitization/
 importance: 4
 featured: true
-summary: "Synthetic-data generation, semantic segmentation, and route tracing for football playcards."
+board: "Digitizing NFL playbooks"
+summary: "I turned scanned NFL playbooks into player route coordinates. I had no labeled scans to train on, so I generated my own examples."
 results:
-  - "Zero real training labels"
-  - "Multi-GPU TensorFlow"
-  - "&gt;80% real-world IoU"
+  - "Trained on synthetically-generated data"
+  - "Over 80% route overlap on a small set of real scans"
 capability: "Computer vision"
-role: "Built the synthetic data pipeline, model, and route tracing"
+role: "Built the synthetic data pipeline, multi-GPU framework and ML model for a TTY Analytics client"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ferran.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="fv-page">
-  <p class="fv-lede">I trained a model to detect routes in NFL playbooks and convert them into structured objects. The main challenge was that there was no annotated dataset. I designed a computer-vision pipeline that learned to identify and extract routes entirely from synthetic examples.</p>
-  <p class="fv-project-period">Project period · {{ page.period }}</p>
+  <p class="fv-lede">I turned scanned NFL playbooks into player route coordinates. I had no labeled scans to train on, so I generated my own examples.</p>
+  <p class="fv-project-period">{{ page.period }}</p>
   <p class="fv-project-role"><span>Role</span> {{ page.role }}</p>
 
   <div class="fv-metric-row">
     <div><strong>0</strong><span>real training labels</span></div>
-    <div><strong>&gt;80%</strong><span>IoU on real playbooks</span></div>
+    <div><strong>&gt;80%</strong><span>route overlap on a small set of real scans</span></div>
     <div><strong>Multi-GPU</strong><span>TensorFlow training</span></div>
   </div>
 
-  <h2>The constraint</h2>
-  <p>The target scans contained thin, branching routes, orientation changes, annotations, colors, and domain-specific visual noise. A simple object detector that works on clean synthetic cards fails to generalize to real playbooks.</p>
+  <h2>Training</h2>
+  <p>I trained a U-Net to segment foreground (routes) from background, and then developed a tracing algorithm to discriminate among routes. I put careful attention to design a loss function that enabled the detection of thin isolated routes as single connected components. </p>
 
-  <h2>The system</h2>
-  <p>I built a synthetic play generator and expanded its variability through adversarial augmentation informed by the real, unlabeled examples. I then trained a U-Net-style semantic-segmentation model in TensorFlow with multiple GPUs. Finally I devised an algorithm to trace the routes from the predicted masks to produce structured play objects.</p>
-  <p>The loss combined focal and Dice terms with topology-aware centerline supervision and hard-example mining. This addressed both the extreme foreground/background imbalance and broken route segments, which make a traced play unusable.</p>
+  <h2>End-to-end development</h2>
+  <p>Starting without examples, I designed the training set with adversarial techniques ensure a broad range of examples was considered variety of examples. The trained models were deployed on GCP with both online and batch serving, which was used internally to help inform the performance of the model in absence of annotated data.</p>
 
-  <h2>Evaluation</h2>
-  <p>Synthetic validation data supported repeatable model selection, but the real objective was performance on scanned client cards. Subject-matter experts annotated a small real-world evaluation set, on which the system achieved greater than 80% intersection over union despite using no real images for training.</p>
+  <h2>Checking real scans</h2>
+  <p>Football experts labeled routes on a small set of real scans. The model scored over 80% on intersection over union, which measures overlap between the predicted routes and the labels.</p>
 
 {% include project_navigation.liquid %}
 
